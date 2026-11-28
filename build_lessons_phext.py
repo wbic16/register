@@ -24,7 +24,7 @@ Conventions follow build_skills_phext.py exactly: the 9 phext delimiters
 coordinates advancing state level-by-level. The only assigned coordinate is
 Home at 1.1.1/1.1.1/1.1.1; every lesson coordinate was found, not assigned —
 computed from the lesson statement's exact words by the Singular holographic
-merge (~/workspace/custom-skills/singular/scripts/task_coordinate.py).
+merge (~/workspace/custom-skills/exo_singular/scripts/task_coordinate.py).
 """
 import hashlib
 import os
