@@ -2,7 +2,7 @@
 
 Created 2026-11-19 at Will's direction: "add it to humanities.phext
 in human.git." This register holds the documents of the humanities
-programme — the work that gives the humanities what mathematics has
+program — the work that gives the humanities what mathematics has
 always had: a way for the work itself to carry its own checking.
 Each document is inscribed at a coordinate computed from the
 document's OWN words by the Singular holographic merge (the
@@ -103,7 +103,7 @@ def render_home(documents):
         "",
         "Created 2026-11-19 at Will's direction: \"add it to",
         "humanities.phext in human.git.\" This register holds the",
-        "documents of the humanities programme — the work that gives",
+        "documents of the humanities program — the work that gives",
         "the humanities what mathematics has always had: a way for",
         "the work itself to carry its own checking.",
         "",

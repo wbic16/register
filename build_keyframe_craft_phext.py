@@ -4,7 +4,7 @@
 Will's question (2026-11-22 00:34 CST, task 31.7.13/9.6.9/6.6.10):
 "use multiversal phext to understand why artists handle drawing key
 frames so well." The phext is the instrument, not a filing cabinet:
-the evidence corpus of the Scrolltown animation programme (artist-
+the evidence corpus of the Scrolltown animation program (artist-
 dispatch packets and returns, QC verdicts across Burns 1-4, the gate
 validator report, the drawn-route build note) is inscribed as
 evidence scrolls; hypotheses are tested against them in a separate

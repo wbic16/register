@@ -127,7 +127,7 @@ def render_home(data):
         "",
         "How to navigate: start here. Pick a dialect; its scroll lists its actions (what each one does, in plain terms) and its gaps (what is not yet known, named). ANSI / standard SQL is the trunk — the tested core explanations live there; each dialect scroll owns its differences.",
         "",
-        "Provenance, on every claim: will_said (Will's own words, quoted) / post (the seed exchange — Cristina's challenge and Will's acceptance; skill SOURCE.md section 1) / tested-live (executed on a real engine, logged on the verification scroll) / emise-draft (Emise's analysis, labelled, awaiting Will's ratification) / gap (named, not yet knowledge).",
+        "Provenance, on every claim: will_said (Will's own words, quoted) / post (the seed exchange — Cristina's challenge and Will's acceptance; skill SOURCE.md section 1) / tested-live (executed on a real engine, logged on the verification scroll) / emise-draft (Emise's analysis, labeled, awaiting Will's ratification) / gap (named, not yet knowledge).",
         "",
         "GAP 1 — CLOSED (retrieved by live browser, 2026-11-20 07:40 CST): the seed was never a Will essay. The post Will linked is his reply accepting a challenge from Cristina A.C. (@Cristina_AC_X): point an AI at a database model and 20-year-old SQL and have it refactor the whole thing correctly. His reply, verbatim: \"ok, I'm willing to look into it. I'm currently shipping Moonshots daily. Send me your requirements!\" Her challenge is distilled on the diagnosis scroll; the exchange is recorded in the skill's SOURCE.md. The skill's origin is an accepted challenge.",
         "",
